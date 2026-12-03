@@ -1,7 +1,6 @@
 # vivo-iQOO-Bootloader-Root-
-=======================================
-vivo iQOO Z10 Turbo Pro (PD2453 / SM8735) Bootloader 与 Root机制研究报告
-=======================================
+vivo iQOO Z10 Turbo Pro (PD2453/SM8735) Bootloader 与 Root机制研究报告
+===============
 
 研究时间: 2026-11 ~ 2026-12
 设备: iQOO Z10 Turbo Pro (V2453A / PD2453)
